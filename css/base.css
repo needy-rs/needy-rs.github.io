@@ -1,0 +1,71 @@
+@font-face {
+  font-family: Pixelify;
+  src: url('../assets/fonts/pixel.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Press;
+  src: url('../assets/fonts/press.woff2') format('woff2');
+  font-display: swap;
+}
+
+:root {
+  --ink: #4d23cd;
+  --text: #392675;
+  --mint: #90f3e1;
+  --pink: #f0d1f1;
+  --paper: #fffbff;
+  --shade: #4d23cd47;
+  --left: url('../assets/backgrounds/day-left.png');
+  --right: url('../assets/backgrounds/day-right.png');
+  --edge: min(28vh, max(11.5vw, (100vw - 1140px) / 2));
+  --width: min(74vw, 1060px);
+  scrollbar-color: #9970ed #f3dffc;
+  scroll-behavior: smooth;
+  scroll-padding: 24px;
+}
+[data-time="dusk"] {
+  --left: url('../assets/backgrounds/dusk-left.png');
+  --right: url('../assets/backgrounds/dusk-right.png');
+  --mint: #ffc9ad;
+  --pink: #ffc6de;
+  --paper: #fff7f4;
+}
+[data-time="night"] {
+  --left: url('../assets/backgrounds/night-left.png');
+  --right: url('../assets/backgrounds/night-right.png');
+  --mint: #90c1ff;
+  --pink: #d3c4ff;
+  --paper: #f6f1ff;
+}
+* { box-sizing: border-box; }
+::selection { color: white; background: var(--ink); }
+body {
+  margin: 0;
+  background: #fae7ff url('../assets/backgrounds/tile.png');
+  font: 400 20px/1.35 Pixelify, monospace;
+  color: var(--text);
+  padding: clamp(18px, 2.2vw, 34px) 0;
+}
+body::before, body::after {
+  content: '';
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: var(--edge);
+  background: var(--left) center / 100% 100% no-repeat;
+  image-rendering: pixelated;
+  z-index: -1;
+}
+body::after { left: auto; right: 0; background-image: var(--right); }
+:root:not([data-time="day"]) body { background-blend-mode: multiply; }
+[data-time="dusk"] body { background-color: #ffaec6; }
+[data-time="night"] body { background-color: #55429a; }
+img { image-rendering: pixelated; }
+button, a, summary { color: var(--ink); font: inherit; cursor: pointer; }
+button { padding: 0; border: 0; background: none; }
+a { text-underline-offset: .15em; }
+a:hover { color: #a71f80; }
+:focus-visible { outline: 3px dashed #c72b84; outline-offset: 3px; }
+h1, h2, p, dl, dd { margin: 0; }
+.symbols, [hidden] { display: none !important; }

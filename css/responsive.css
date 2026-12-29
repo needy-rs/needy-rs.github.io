@@ -1,0 +1,78 @@
+@media (max-width: 1170px) {
+  :root { --width: 80vw; --edge: 8.5vw; }
+  nav { font-size: 17px; gap: 12px; }
+  .brand { font-size: 14px; }
+  .taskbar { gap: 12px; padding-inline: 12px; }
+  .settings { gap: 8px; }
+  main { gap: 20px 16px; margin-block: 20px; }
+  .about { padding: 15px; gap: 14px; }
+  .gallery { padding: 10px; }
+  dt img { width: 20px; height: 20px; }
+  .pager { font-size: 16px; }
+}
+@media (max-width: 960px) {
+  :root { --width: 94vw; --edge: 0px; }
+  .bar { font-size: 19px; }
+}
+@media (max-width: 1040px) {
+  .settings { margin-left: auto; }
+  .taskbar { flex-wrap: wrap; gap: 8px; }
+  nav { order: 1; width: 100%; justify-content: space-around; border-top: 2px solid #c8a9e3; padding-top: 6px; }
+}
+@media (max-width: 800px) {
+  main { grid-template-columns: minmax(0, 1fr); }
+  .about { font-size: 20px; padding: 20px; }
+  .builds { font-size: 18px; }
+  .comparison table { font-size: 18px; }
+  .comparison td, .comparison th { padding: 10px; }
+  .pager { font-size: 18px; }
+  .actions .button { padding-inline: .62em; }
+  .intro p { font-size: max(18px, 2.55cqw); }
+}
+@media (max-width: 640px) {
+  body { padding-block: 12px 20px; font-size: 18px; }
+  .brand { font-size: 13px; gap: 6px; }
+  .brand img { width: 30px; }
+  .taskbar, footer { padding-inline: 10px; }
+  nav { flex-wrap: wrap; justify-content: center; gap: 5px 16px; }
+  nav a { min-height: 26px; display: flex; align-items: center; }
+  main { gap: 16px; margin-block: 16px; }
+  .bar { gap: 7px; padding: 5px; }
+  .bar img { width: 21px; height: 21px; }
+  .controls button { width: 26px; height: 26px; }
+  .welcome { flex-direction: column; align-items: center; }
+  .intro { padding: 32px 0 0; text-align: center; }
+  h1 { font-size: min(10.3cqw, 54px); }
+  .intro p { font-size: clamp(16px, 5cqw, 22px); margin: 18px 0; }
+  .actions { justify-content: center; gap: 12px; }
+  .actions .button { font-size: clamp(16px, 5cqw, 20px); padding: .6em; }
+  .art { position: relative; right: auto; margin: 16px 0 0; width: min(84%, 350px); aspect-ratio: 1.42; }
+  .about { padding: 16px; font-size: 18px; }
+  .about dl, .pager { font-size: 16px; }
+  .builds { grid-template-columns: 1fr; gap: 22px; }
+  .builds > div:first-child { padding: 0 0 22px; border-right: 0; border-bottom: 2px dotted #c6a9f3; }
+  .builds > div:last-child { padding: 0; }
+  .builds > div { gap: 10px; }
+  .comparison { font-size: 16px; padding: 10px; }
+  .comparison table { font-size: clamp(14px, 4vw, 17px); }
+  .comparison th, .comparison td { padding: 8px 5px; }
+  dt { gap: 5px; }
+  .questions { padding-inline: 14px; }
+  summary { font-size: 19px; padding: 14px 0; }
+  footer { font-size: 15px; gap: 10px; flex-wrap: wrap; }
+  dialog .about { font-size: 19px; }
+  dialog .welcome { overflow: auto; }
+}
+@media (max-width: 380px) {
+  nav { column-gap: 12px; font-size: 16px; }
+  .comparison { padding: 6px; }
+  .comparison th, .comparison td { padding: 7px 3px; }
+  .brand { font-size: 12px; }
+  .settings .bevel { min-width: 32px; }
+  .builds .button { font-size: 16px; padding-inline: 8px; }
+  .actions .external, dt img, footer img { display: none; }
+  .about { padding: 12px; }
+  .about dl { font-size: 15px; }
+  .pager { font-size: 15px; }
+  .counter { display: block; }
+}

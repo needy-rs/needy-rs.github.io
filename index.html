@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ru" data-time="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#efd5fa">
+  <title>Needy.rs — NEEDY STREAMER OVERLOAD на Rust</title>
+  <meta name="description" content="Фанатский порт NEEDY STREAMER OVERLOAD на Rust. Готовые сборки для Windows, Linux и Android, исходники и сравнение с оригиналом.">
+  <link rel="icon" href="assets/icons/heart.png">
+  <link rel="preload" href="assets/fonts/press.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/pixel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/desktop.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="telegram" viewBox="0 0 24 24"><path fill="currentColor" d="M21 2.9 1.7 10.4c-1.5.6-1.5 1.5-.2 1.9l5.1 1.6 2 6.1c.2.6.4.7.9.7.4 0 .7-.2 1-.5l2.5-2.4 5.2 3.8c1 .6 1.7.3 2-1l3.4-16.2c.4-1.6-.6-2.3-2.6-1.5ZM9.7 18l-.5-4.3 10-7.3c.4-.3.7 0 .4.3l-8.3 7.8Z"/></symbol>
+    <symbol id="external" viewBox="0 0 16 16"><path d="M4 3h9v9m0-9L3 13" fill="none" stroke="currentColor" stroke-width="2.3"/></symbol>
+    <symbol id="spark" viewBox="0 0 11 13"><path fill="currentColor" d="M5 0h1v3h1v2h2v1h2v1H9v1H7v2H6v3H5v-3H4V8H2V7H0V6h2V5h2V3h1z"/></symbol>
+    <symbol id="chevron" viewBox="0 0 12 12"><path fill="currentColor" d="M3 0h2v2H3zm2 2h2v2H5zm2 2h2v4H7zM5 8h2v2H5zm-2 2h2v2H3z"/></symbol>
+  </svg>
+
+  <header class="taskbar">
+    <a class="brand" href="#top"><img src="assets/icons/computer.png" alt="">Needy.rs</a>
+    <nav aria-label="Разделы" data-label="Sections">
+      <a href="#about" data-en="About">О проекте</a>
+      <a href="#screens" data-en="Screenshots">Скриншоты</a>
+      <a href="#builds" data-en="Builds">Сборки</a>
+      <a href="#comparison" data-en="Comparison">Сравнение</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="settings">
+      <button id="theme" class="bevel" aria-label="Сменить время суток" data-label="Change time of day"><img src="assets/icons/sun.png" alt=""></button>
+      <div class="languages">
+        <button lang="ru" class="bevel" aria-label="Русский" aria-pressed="true">RU</button>
+        <button lang="en" class="bevel" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="window" id="welcome" aria-labelledby="name">
+      <div class="bar"><img src="assets/icons/heart.png" alt=""><span>Welcome.exe</span></div>
+      <div class="pane welcome">
+        <div class="intro">
+          <h1 id="name">Needy<span>.rs</span></h1>
+          <p><span data-en="A fan port of">Фанатский порт</span><br>NEEDY STREAMER OVERLOAD<br><span data-en="in Rust">на Rust</span></p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/needy-rs">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.74-1.55-2.56-.3-5.26-1.29-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.3-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.28 5.69.42.36.79 1.06.79 2.14v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg>
+              GitHub<svg class="external" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+            <a class="button" href="https://t.me/needy_rs">
+              <svg aria-hidden="true"><use href="#telegram"/></svg>
+              Telegram<svg class="external" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="art" aria-hidden="true">
+          <img class="portrait" src="assets/images/portrait.png" width="218" height="193" alt="">
+          <img class="heart one" src="assets/icons/heart.png" alt="">
+          <img class="heart two" src="assets/icons/heart.png" alt="">
+          <svg class="star a"><use href="#spark"/></svg><svg class="star b"><use href="#spark"/></svg>
+          <svg class="star c"><use href="#spark"/></svg><svg class="star d"><use href="#spark"/></svg>
+          <svg class="star e"><use href="#spark"/></svg><svg class="star f"><use href="#spark"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="window" id="about">
+      <div class="bar"><img src="assets/icons/folder.png" alt=""><h2 data-en="About the project">О проекте</h2></div>
+      <div class="pane about">
+        <p data-en="We’re the Needy.rs team. We’re rewriting the game in Rust for fun. The port runs on Windows, natively on Linux and even on Android phones.">Мы — команда Needy.rs. Ради фана переписываем игру на Rust. Порт уже работает на Windows, на Linux без Wine и даже на телефонах с Android.</p>
+        <dl>
+          <div><dt><img src="assets/icons/computer.png" alt=""><span data-en="Platforms">Платформы</span></dt><dd>Windows, Linux, Android</dd></div>
+          <div><dt><img src="assets/icons/note.png" alt=""><span data-en="License">Лицензия</span></dt><dd><a href="https://github.com/needy-rs/core/blob/main/LICENSE">GPL-3.0</a></dd></div>
+          <div><dt><img src="assets/icons/globe.png" alt=""><span data-en="Source">Исходники</span></dt><dd><a href="https://github.com/needy-rs/core">needy-rs/core</a></dd></div>
+        </dl>
+        <a class="button build" href="#builds"><img src="assets/icons/builds.png" alt=""><span data-en="Try Needy.rs">Попробовать Needy.rs</span><svg class="down" aria-hidden="true"><use href="#chevron"/></svg></a>
+      </div>
+    </section>
+
+    <section class="window" id="screens">
+      <div class="bar"><img src="assets/icons/pictures.png" alt=""><h2 data-en="Screenshots">Скриншоты</h2></div>
+      <div class="pane gallery">
+        <a class="preview" href="assets/screenshots/start.png" aria-label="Увеличить скриншот" data-label="Enlarge screenshot">
+          <img src="assets/screenshots/start.png" width="1443" height="831" alt="Главный экран Needy.rs" data-alt="Needy.rs title screen">
+          <img src="assets/screenshots/example.png" width="1920" height="1080" alt="Игровой рабочий стол" data-alt="In-game desktop" hidden>
+        </a>
+        <div class="pager">
+          <button class="bevel prev" aria-label="Предыдущий скриншот" data-label="Previous screenshot"><svg><use href="#chevron"/></svg></button>
+          <span aria-live="polite"><span class="caption"></span> <span class="counter"></span></span>
+          <button class="bevel next" aria-label="Следующий скриншот" data-label="Next screenshot"><svg><use href="#chevron"/></svg></button>
+        </div>
+        <a class="original" href="assets/screenshots/start.png" target="_blank" rel="noopener" data-en="Open full size in a new tab">Открыть оригинал в новой вкладке</a>
+      </div>
+    </section>
+
+    <section class="window" id="builds">
+      <div class="bar"><img src="assets/icons/builds.png" alt=""><h2 data-en="Builds">Сборки</h2></div>
+      <div class="pane builds">
+        <div>
+          <h3 data-en="Ready to play">Готовые сборки</h3>
+          <p data-en="Pick a Windows, Linux or Android build in our Telegram channel. Each file has a SHA-256 checksum in its caption.">Выберите файл для Windows, Linux или Android в нашем Telegram-канале. Под каждым файлом есть контрольная сумма SHA-256.</p>
+          <a class="button primary" href="https://t.me/NeedyRSBuilds">
+            <svg aria-hidden="true"><use href="#telegram"/></svg>
+            <span data-en="Builds on Telegram">Сборки в Telegram</span><svg class="external" aria-hidden="true"><use href="#external"/></svg>
+          </a>
+        </div>
+        <div>
+          <h3 data-en="From source">Из исходников</h3>
+          <p data-en="Use your own copy of the game for the art, music and dialogue. The README lists the tools, export steps and build commands.">Понадобится своя копия игры для графики, музыки и диалогов. В README есть список инструментов, шаги экспорта и команды для сборки.</p>
+          <a class="button" href="https://github.com/needy-rs/core/blob/main/docs/README.ru.md#сборка" data-href="https://github.com/needy-rs/core#build-from-your-copy">
+            <img src="assets/icons/book.png" alt=""><span data-en="Build it yourself">Собрать самому</span><svg class="external" aria-hidden="true"><use href="#external"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="window" id="comparison">
+      <div class="bar"><img src="assets/icons/stats.png" alt=""><h2 data-en="Comparison">Сравнение</h2></div>
+      <div class="pane comparison">
+        <table aria-label="Сравнение с оригиналом" data-label="Comparison with the original game">
+          <thead>
+            <tr>
+              <th scope="col" data-en="Metric">Параметр</th>
+              <th scope="col" data-en="Original">Оригинал</th>
+              <th scope="col">Needy.rs</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row" data-en="Files, uncompressed">Файлы без сжатия</th>
+              <td data-en="1.352 GB">1,352 ГБ</td><td data-en="1.166 GB">1,166 ГБ</td>
+            </tr>
+            <tr>
+              <th scope="row" data-en="Memory (RSS)">Память (RSS)</th>
+              <td data-en="~861 MiB">~861 МиБ</td><td data-en="~233 MiB">~233 МиБ</td>
+            </tr>
+            <tr>
+              <th scope="row" data-en="Memory (PSS)">Память (PSS)</th>
+              <td data-en="~709 MiB">~709 МиБ</td><td data-en="~152 MiB">~152 МиБ</td>
+            </tr>
+            <tr>
+              <th scope="row" data-en="Platforms">Платформы</th>
+              <td>Windows, macOS</td><td>Windows, Linux, Android, macOS*</td>
+            </tr>
+          </tbody>
+        </table>
+        <p data-en="* Needy.rs on macOS is unverified.">* Работу Needy.rs на macOS пока не проверяли.</p>
+        <p data-en="We measured the main process 22 seconds after launch on the same Linux PC. The original ran through Wine and Needy.rs ran natively. The scenes may have differed.">Мы замерили память основного процесса через 22 секунды после запуска на одном ПК с Linux. Оригинал запускали через Wine, Needy.rs — напрямую. Игровые сцены могли различаться.</p>
+        <a href="https://github.com/needy-rs/core/blob/main/docs/README.ru.md#платформы-и-замеры" data-href="https://github.com/needy-rs/core#local-comparison" data-en="Measurement details on GitHub">Подробности замеров на GitHub</a>
+      </div>
+    </section>
+
+    <section class="window" id="faq">
+      <div class="bar"><img src="assets/icons/chat.png" alt=""><h2 data-en="FAQ">Частые вопросы</h2></div>
+      <div class="pane questions">
+        <details>
+          <summary data-en="Is Needy.rs an official port?">Это официальный порт?</summary>
+          <p data-en="No. Needy.rs is an independent fan project. The original game is also known as NEEDY GIRL OVERDOSE. The rights to the game and its characters remain with their respective owners.">Нет, Needy.rs — независимый фанатский проект. Оригинальная игра также известна как NEEDY GIRL OVERDOSE. Права на игру и персонажей остаются у их владельцев.</p>
+        </details>
+        <details>
+          <summary data-en="Do I need Rust to play?">Нужно ли устанавливать Rust?</summary>
+          <p><span data-en="Only if you want to compile the port yourself. Ready-made builds are available in our Telegram channel. ">Только если хотите собрать порт самостоятельно. Готовые версии можно взять в нашем Telegram-канале. </span><a href="#builds" data-en="Go to builds">К сборкам</a></p>
+        </details>
+        <details>
+          <summary data-en="Can I play on Android?">Можно играть на Android?</summary>
+          <p><span data-en="Yes. You can build a personal APK on Linux with Docker for arm64-v8a or armeabi-v7a. The APK includes game assets, so please keep it private. ">Да. На Linux с Docker можно собрать APK для arm64-v8a или armeabi-v7a. В APK попадут ресурсы игры, поэтому его нельзя распространять. </span><a href="https://github.com/needy-rs/core/blob/main/docs/README.ru.md#android-linux--docker" data-href="https://github.com/needy-rs/core#android-linux--docker" data-en="Android guide">Сборка для Android</a></p>
+        </details>
+        <details>
+          <summary data-en="How can I help?">Как помочь проекту?</summary>
+          <p><span data-en="Found a bug? Tell us what happened, your platform and how to reproduce it in ">Нашли баг? Укажите платформу, опишите, что произошло и как повторить ошибку, в </span><a href="https://github.com/needy-rs/core/issues">GitHub Issues</a><span data-en=". You can also suggest changes in a pull request.">. Исправления можно предложить через pull request.</span></p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="#top"><img src="assets/icons/hearts.png" alt="">Needy.rs</a>
+    <a href="https://github.com/ArThirtyFour/NeedyWebUI">NeedyWebUI</a>
+    <a href="https://github.com/needy-rs/site" data-en="Site source">Код сайта</a>
+  </footer>
+  <dialog aria-labelledby="dialog-title"></dialog>
+</body>
+</html>
